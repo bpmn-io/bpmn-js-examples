@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "bpmn-js": "^18.33.1",
-    "diagram-js-minimap": "^5.2.0",
+    "diagram-js-minimap": "^5.6.0",
     "jquery": "^4.1.0"
   }
 }
