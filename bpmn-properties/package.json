@@ -37,7 +37,7 @@
     "mocha-test-container-support": "^0.2.0",
     "npm-run-all2": "^9.0.0",
     "puppeteer": "^26.0.0",
-    "webpack": "^5.104.1"
+    "webpack": "^5.113.0"
   },
   "dependencies": {
     "bpmn-js": "^18.33.1"
