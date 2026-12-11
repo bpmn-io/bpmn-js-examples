@@ -1,11 +1,8 @@
-// use puppeteer provided Chrome for testing
-
 // configures browsers to run test against
 // any of [ 'ChromeHeadless', 'Chrome', 'Firefox', 'Safari' ]
 const browsers = (process.env.TEST_BROWSERS || 'ChromeHeadless').split(',');
 
-module.exports = async function(karma) {
-  process.env.CHROME_BIN = await require('puppeteer').executablePath();
+module.exports = function(karma) {
   karma.set({
 
     frameworks: [
