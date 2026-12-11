@@ -39,6 +39,6 @@
   "dependencies": {
     "bpmn-js": "^18.33.1",
     "diagram-js": "^15.30.1",
-    "jquery": "^4.0.0"
+    "jquery": "^4.1.0"
   }
 }
