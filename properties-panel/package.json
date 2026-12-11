@@ -32,7 +32,7 @@
     "@bpmn-io/properties-panel": "^3.35.1",
     "bpmn-js": "^18.33.1",
     "bpmn-js-properties-panel": "^5.45.0",
-    "jquery": "^4.0.0",
+    "jquery": "^4.1.0",
     "min-dash": "^5.0.0"
   },
   "devDependencies": {
