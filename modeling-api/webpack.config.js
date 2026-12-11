@@ -19,7 +19,7 @@ module.exports = {
       },
       {
         test: /\.bpmn$/,
-        use: 'raw-loader'
+        type: 'asset/source'
       }
     ]
   },
