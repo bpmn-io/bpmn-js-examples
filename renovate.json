@@ -20,6 +20,26 @@
       ],
       "groupName": "bpmn-properties-panel dependencies",
       "groupSlug": "bpmn-js-properties-panel"
+    },
+    {
+      "description": "bump the toolkit range on every release",
+      "matchPackageNames": [
+        "bpmn-js"
+      ],
+      "rangeStrategy": "bump"
+    }
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "toolkit version in unpkg links of the examples (one directory deep)",
+      "managerFilePatterns": [
+        "/^[^/]+/[^/]+\\.(html|md)$/"
+      ],
+      "matchStrings": [
+        "unpkg\\.com/(?<depName>bpmn-js)@(?<currentValue>\\d+\\.\\d+\\.\\d+)/"
+      ],
+      "datasourceTemplate": "npm"
     }
   ]
 }
