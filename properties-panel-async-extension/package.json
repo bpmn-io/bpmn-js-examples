@@ -42,7 +42,7 @@
     "webpack-dev-server": "^6.2.1"
   },
   "dependencies": {
-    "@bpmn-io/properties-panel": "^3.61.0",
+    "@bpmn-io/properties-panel": "^3.62.0",
     "bpmn-js": "^18.33.1",
     "bpmn-js-properties-panel": "^5.65.4",
     "cors": "^2.8.6",
