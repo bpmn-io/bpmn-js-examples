@@ -19,7 +19,7 @@ jobs:
     - name: Install dependencies
       run: npm ci
     - name: Project setup
-      uses: bpmn-io/actions/setup@744ad0d19be50c8e659d9d268e96e5acfe7fbaba # latest
+      uses: bpmn-io/actions/setup@768b75ec653bb11a9f8be6ac2644f410241f47ee # v1
     - name: Build examples
       run: npm run build
     - name: Lint examples
