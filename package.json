@@ -22,8 +22,8 @@
   ],
   "license": "MIT",
   "devDependencies": {
-    "eslint": "^9.39.2",
-    "eslint-plugin-bpmn-io": "^2.2.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-bpmn-io": "^2.5.0",
     "npm-run-all2": "^9.1.0"
   },
   "workspaces": [
