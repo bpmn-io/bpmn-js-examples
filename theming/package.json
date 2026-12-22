@@ -15,11 +15,11 @@
     "inherits-browser": "^0.1.0"
   },
   "devDependencies": {
-    "@rollup/plugin-commonjs": "^29.1.0",
+    "@rollup/plugin-commonjs": "^29.1.2",
     "@rollup/plugin-json": "^6.2.0",
-    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-node-resolve": "^16.1.0",
     "npm-run-all2": "^9.1.0",
     "open-cli": "^9.0.0",
-    "rollup": "^4.70.1"
+    "rollup": "^4.71.0"
   }
 }
