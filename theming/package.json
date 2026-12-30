@@ -20,6 +20,6 @@
     "@rollup/plugin-node-resolve": "^16.1.0",
     "npm-run-all2": "^9.1.0",
     "open-cli": "^9.0.0",
-    "rollup": "^4.71.0"
+    "rollup": "^5.0.0"
   }
 }
